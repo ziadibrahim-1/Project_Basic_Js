@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sign In</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="auth-page">
+    <form id="signin-form" class="card" novalidate>
+      <h1>Sign In</h1>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="user@example.com" autocomplete="email" autofocus required />
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" placeholder="Password" autocomplete="current-password" required />
+      <p id="signin-error" class="error hidden" role="alert" aria-live="assertive">Invalid input or credentials.</p>
+      <button id="signin-btn" type="submit">Sign In</button>
+      <p class="muted">Don't have an account? <a href="signup.html">Sign Up</a></p>
+    </form>
+  </main>
+  <script src="js/auth.js"></script>
+  <script src="js/signin.js"></script>
+</body>
+</html>
